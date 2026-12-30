@@ -1,3 +1,22 @@
+.hero.category-archive {
+	height: auto;
+	min-height: 100vh;
+	background-color: transparent;
+
+	.inner-hero {
+		box-sizing: border-box;
+		height: auto;
+		min-height: inherit;
+		// Leave room for the fixed header and collapsed canvas controls.
+		padding-top: 120px;
+	}
+
+	.hero-text-container {
+		min-width: 0;
+		overflow-wrap: break-word;
+	}
+}
+
 .blog-posts {
 	list-style: none;
 	padding: 0;
